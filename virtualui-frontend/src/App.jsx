@@ -6,6 +6,7 @@ import axios from 'axios'
 import {useDispatch } from 'react-redux'
 
 import {setUserData} from './redux/userSlice'
+import Generate from './pages/Generate'
 
 export const ServerUrl="http://localhost:8000"
 const App = () => {
@@ -32,6 +33,8 @@ const App = () => {
     <Routes>
 
       <Route path="/" element={<Home />} />
+      <Route path="/generate" element={<Generate/>} />
+
       
     </Routes>
    

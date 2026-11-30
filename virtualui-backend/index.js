@@ -7,7 +7,8 @@ import userRouter from "./routes/user.route.js";
 import cors from "cors"
 import componentRouter from "./routes/component.route.js";
 dotenv.config();
-
+import dns from "node:dns";
+dns.setServers(["8.8.8.8", "1.1.1.1"]);         
 const app = express();
 
 
