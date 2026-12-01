@@ -23,6 +23,7 @@ import { TbX } from "react-icons/tb";
 import axios from "axios";
 import { ServerUrl } from "../App";
 import { setUserData } from "../redux/userSlice";
+import { LiveComponentPreview } from "../components/LiveComponentPreview";
 
 const Toast = ({ message, type, onClose }) => {
   return (
@@ -315,6 +316,12 @@ function Generate() {
           </div>
         </motion.div>
       </div>
+
+      {
+        generated?.code && (
+            <LiveComponentPreview code={generated.code}/>
+        )
+      }
 
       {!generated && !generating && (
         <motion.div
