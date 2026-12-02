@@ -1,6 +1,6 @@
 {
-  "name": "virtualui-lib",
-  "version": "1.0.0",
+  "name": "@divyanshinigam/virtualui-lib",
+  "version": "1.0.3",
   "description": "Virtual UI React Component Library",
   "license": "ISC",
   "author": "Capstone Team",

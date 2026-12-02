@@ -12,7 +12,7 @@ export const askAI = async (messages) => {
         model: "deepseek/deepseek-chat", // ← free DeepSeek V3
         messages: messages,
         temperature: 0.7,
-        max_tokens: 2000,
+        max_tokens: 8000,
         response_format: { type: "json_object" }, // ← enforce JSON output
       },
       {
