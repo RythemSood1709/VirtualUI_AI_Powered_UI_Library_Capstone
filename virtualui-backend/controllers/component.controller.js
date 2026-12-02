@@ -42,6 +42,7 @@ export const saveComponent = async (req, res) => {
     });
     return res.status(200).json(component);
   } catch (error) {
+    console.log("GENERATE ERROR:", error);
     return res.status(500).json({
       message: `failed to save component ${error}`,
     });
@@ -133,7 +134,7 @@ export const publishComponent = async (req, res) => {
       stdio: "inherit",
     });
     component.visibility = "public";
-    component.npmPackage = "virtual-ui-library";
+    component.npmPackage = "@divyanshinigam/virtualui-lib";
 
     await component.save();
 
@@ -141,7 +142,7 @@ export const publishComponent = async (req, res) => {
       message: "Component published successfully",
     });
   } catch (error) {
-    console.log(error);
+    console.log("PUBLISH ERROR:", error.message, error.stderr?.toString());
     return res.status(500).json({
       message: "Component published error",
     });
